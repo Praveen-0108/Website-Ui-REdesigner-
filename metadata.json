@@ -1,0 +1,6 @@
+{
+  "name": "Website UI Redesigner",
+  "description": "Perform heuristic evaluation of websites, create custom mood boards and style guides, and design high-fidelity interactive mockups to solve usability issues.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
